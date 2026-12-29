@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.1 - 2026-12-29
+
+### Changed
+- Updated DocumentFormat.OpenXml to 3.5.1.
+
 ## 1.4.0 - 2026-02-03
 ### Added
 - No functionality added
